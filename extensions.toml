@@ -6426,6 +6426,10 @@ version = "0.2.0"
 submodule = "extensions/xquery"
 version = "0.0.1"
 
+[xquery-basex]
+submodule = "extensions/xquery-basex"
+version = "0.1.0"
+
 [xscriptor-theme]
 submodule = "extensions/xscriptor-theme"
 version = "0.1.0"
